@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Default CSS variables — overridden at runtime by ThemeProvider
+  using values from the company's theme API endpoint.
+  No theme colors are hardcoded here.
+*/
+:root {
+  --color-primary: #2563eb;
+  --color-secondary: #22c55e;
+  --color-accent: #f59e0b;
+  --color-bg: #ffffff;
+  --color-text: #111827;
+  --font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --radius: 0.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
